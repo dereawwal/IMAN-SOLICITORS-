@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>IMAN Solicitors | Justice You Can Trust</title>
+    <meta name="description"
+        content="IMAN Solicitors provides expert legal representation and advice. We fight for your rights with integrity and dedication.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Premium Glassmorphism Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" class="scale-icon">
+                    <path d="M16 16l3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" />
+                    <path d="M2 16l3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" />
+                    <path d="M7 21h10" />
+                    <path d="M12 3v18" />
+                    <path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2" />
+                </svg>
+                <span>IMAN Solicitors</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#services" class="nav-link">Practice Areas</a>
+                <a href="#about" class="nav-link">About Us</a>
+                <a href="#consultation" class="nav-link">Consultation</a>
+                <a href="#contact" class="btn btn-outline nav-cta">Offices</a>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Drawer Layer -->
+    <div class="mobile-drawer" id="mobileDrawer">
+        <button class="close-drawer" id="closeDrawer" aria-label="Close Menu">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round" class="close-icon">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+        <nav class="mobile-nav">
+            <a href="#services" class="mobile-link">Practice Areas</a>
+            <a href="#about" class="mobile-link">About Us</a>
+            <a href="#consultation" class="mobile-link">Book a Consultation</a>
+            <a href="#contact" class="mobile-link">Offices</a>
+        </nav>
+    </div>
+
+    <!-- Mouse Follower Glow (JS Feature) -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <main>
+        <section class="hero" id="hero">
+            <!-- Parallax Background Element -->
+            <div class="hero-bg" id="heroBg"></div>
+            <div class="hero-overlay"></div>
+
+            <div class="container hero-content">
+                <h1 class="reveal-up">Justice You Can <span class="text-gradient">Trust.</span></h1>
+                <p class="reveal-up delay-1">Expert legal representation tailored to your needs. We are dedicated to
+                    defending your rights with integrity and unparalleled excellence.</p>
+                <div class="hero-actions reveal-up delay-2">
+                    <a href="#consultation" class="btn btn-primary">Book a Consultation</a>
+                    <a href="#services" class="btn btn-secondary">Our Services</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services section-padding">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2 class="section-title">Areas of Expertise</h2>
+                    <p>Comprehensive, robust legal solutions for personal and commercial matters.</p>
+                </div>
+                <div class="grid services-grid">
+                    <div class="card service-card reveal-up sequence">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <rect x="2" y="7" width="20" height="14" rx="2" ry="2" />
+                                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+                            </svg>
+                        </div>
+                        <h3>Corporate Practice</h3>
+                        <p>Strategic guidance for corporate structuring, contracts, mergers, and compliance.</p>
+                        <div class="card-hover-border"></div>
+                    </div>
+                    <div class="card service-card reveal-up sequence">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            </svg>
+                        </div>
+                        <h3>Litigation</h3>
+                        <p>Fierce representation in dispute resolution and civil court proceedings.</p>
+                        <div class="card-hover-border"></div>
+                    </div>
+                    <div class="card service-card reveal-up sequence">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path
+                                    d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4" />
+                            </svg>
+                        </div>
+                        <h3>Estate and Trust Administration</h3>
+                        <p>Expert management and protection of your assets, wills, and trusts.</p>
+                        <div class="card-hover-border"></div>
+                    </div>
+                    <div class="card service-card reveal-up sequence">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="9 11 12 14 22 4" />
+                                <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11" />
+                            </svg>
+                        </div>
+                        <h3>Election Matters</h3>
+                        <p>Specialized legal counsel for electoral disputes and campaign regulations.</p>
+                        <div class="card-hover-border"></div>
+                    </div>
+                    <div class="card service-card reveal-up sequence">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                <circle cx="9" cy="7" r="4" />
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                            </svg>
+                        </div>
+                        <h3>Family Law</h3>
+                        <p>Compassionate guidance through divorce, custody, and family disputes.</p>
+                        <div class="card-hover-border"></div>
+                    </div>
+                    <div class="card service-card reveal-up sequence">
+                        <div class="card-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                                <polyline points="9 22 9 12 15 12 15 22" />
+                            </svg>
+                        </div>
+                        <h3>Property Law and Estate Management</h3>
+                        <p>Comprehensive handling of conveyancing, leases, and real estate litigation.</p>
+                        <div class="card-hover-border"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about section-padding section-dark">
+            <div class="container dual-col">
+                <div class="about-text reveal-left">
+                    <h2 class="section-title">A Legacy of Excellence</h2>
+                    <p>With decades of combined experience, our partners bring a wealth of knowledge and an unyielding
+                        track record of success to every case. We believe in transparent communication, relentless
+                        advocacy, and achieving absolute resolution for those we represent.</p>
+                    <ul class="feature-list">
+                        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg> Dedicated Case Management</li>
+                        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg> Transparent, Upfront Fees</li>
+                        <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg> Around-the-clock Support Portal</li>
+                    </ul>
+                </div>
+                <div class="about-image-wrapper reveal-right">
+                    <div class="about-image-placeholder generate-image-target">
+                        <!-- Image populated via CSS -->
+                    </div>
+                    <div class="image-decoration"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="consultation" class="consultation section-padding">
+            <div class="container dual-col align-start">
+                <div class="consultation-info reveal-left">
+                    <h2 class="section-title">Book a Consultation</h2>
+                    <br><br>
+                    <p style="margin-bottom: 2rem;">Ready to enforce your rights? Schedule a highly confidential
+                        consultation with our partners. Fill out the form securely, and our legal team will be in touch
+                        shortly.</p>
+                </div>
+
+                <div class="form-wrapper reveal-right">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group empty-label">
+                            <input type="text" id="name" name="name" required placeholder="Full Name">
+                        </div>
+                        <div class="form-group empty-label">
+                            <input type="email" id="email" name="email" required placeholder="Email Address">
+                        </div>
+                        <div class="form-group empty-label">
+                            <div class="custom-select-wrapper">
+                                <select id="service" name="service" required>
+                                    <option value="" disabled selected>Area of Interest</option>
+                                    <option value="corporate">Corporate Practice</option>
+                                    <option value="litigation">Litigation</option>
+                                    <option value="estates">Estate and Trust Administration</option>
+                                    <option value="election">Election Matters</option>
+                                    <option value="family">Family Law</option>
+                                    <option value="property">Property Law and Estate Management</option>
+                                    <option value="other">Other Inquiry</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group empty-label">
+                            <textarea id="message" name="message" rows="5" required
+                                placeholder="Your Message"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+                        <div id="formStatus" class="form-status"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact section-padding bg-light">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <h2 class="section-title">Our Offices</h2>
+                    <p>Visit or contact us at any of our established locations.</p>
+                </div>
+
+                <div class="grid locations-grid reveal-up">
+                    <div class="card location-group"
+                        style="background: white; padding: 2rem; border-radius: var(--border-radius); box-shadow: var(--shadow-sm);">
+                        <h4 class="location-title">Lagos Office</h4>
+                        <div class="simple-method" style="margin-top: 1rem;">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--primary-color)"
+                                stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                            <span>70D Allen Avenue, 3rd Floor, Sahadatu Plaza, Ikeja, Lagos.</span>
+                        </div>
+                        <div class="simple-method" style="margin-top: 0.5rem;">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--primary-color)"
+                                stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                            <span>08023132314, 08103493496</span>
+                        </div>
+                    </div>
+
+                    <div class="card location-group"
+                        style="background: white; padding: 2rem; border-radius: var(--border-radius); box-shadow: var(--shadow-sm);">
+                        <h4 class="location-title">Abuja Office</h4>
+                        <div class="simple-method" style="margin-top: 1rem;">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--primary-color)"
+                                stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                            <span>Suite 303, Copper House, Opposite Abuja High Court Wuse Zone 5, Abuja.</span>
+                        </div>
+                        <div class="simple-method" style="margin-top: 0.5rem;">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--primary-color)"
+                                stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                            <span>08103493496</span>
+                        </div>
+                    </div>
+
+                    <div class="card location-group"
+                        style="background: white; padding: 2rem; border-radius: var(--border-radius); box-shadow: var(--shadow-sm);">
+                        <h4 class="location-title">Ilorin Office</h4>
+                        <div class="simple-method" style="margin-top: 1rem;">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--primary-color)"
+                                stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                            <span>C/O Saka Elias & Co, 241, Ibrahim Taiwo Road, Opp, Powa Shopping Complex, Ilorin,
+                                Kwara State</span>
+                        </div>
+                        <div class="simple-method" style="margin-top: 0.5rem;">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--primary-color)"
+                                stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                            <span>08033946809</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center"
+                    style="margin-top: 3rem; display: flex; flex-direction: column; align-items: center;">
+                    <h4 class="location-title" style="margin-bottom: 0.5rem; text-align: center;">Email Address</h4>
+                    <div class="simple-method ext-email" style="font-size: 1.1rem; align-items: center;">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--primary-color)"
+                            stroke-width="2">
+                            <circle cx="12" cy="12" r="4" />
+                            <path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-3.92 7.94" />
+                        </svg>
+                        <span>imansolicitors@yahoo.com</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content reveal-up">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" class="scale-icon">
+                        <path d="M16 16l3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" />
+                        <path d="M2 16l3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z" />
+                        <path d="M7 21h10" />
+                        <path d="M12 3v18" />
+                        <path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2" />
+                    </svg>
+                    <span>IMAN</span>
+                </a>
+                <p>Establishing authority. Ensuring justice. Uncompromising legal defense since 2011.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Practice Areas</h4>
+                <a href="#consultation">Corporate Practice</a>
+                <a href="#consultation">Litigation</a>
+                <a href="#consultation">Estate and Trust Administration</a>
+                <a href="#consultation">Election Matters</a>
+                <a href="#consultation">Family Law</a>
+                <a href="#consultation">Property Law and Estate Management</a>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 IMAN Solicitors. Completely Secured & Proprietary.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
